@@ -1,0 +1,41 @@
+username,followers,following,posts,bio,verified,country,account_age_years
+zlgzqpjelg,362658,557,1791,Nature admirer 🌿,True,Japan,12
+yoavjih,993478,4620,914,Food lover 🍕,False,Canada,5
+lpkwklwc,357916,4427,1879,Digital creator 📸,False,Canada,1
+zrzcbpyrso,2543,2723,1973,Dream. Believe. Achieve ✨,True,Australia,9
+pjxbaqhwqa,924815,3803,926,Dream. Believe. Achieve ✨,True,India,10
+wvfwhitoeg,57545,4981,1763,Food lover 🍕,True,Canada,11
+iksutj,327688,3643,571,Dream. Believe. Achieve ✨,False,Australia,2
+qiavlttqn,960836,3447,1362,Coffee addicted ☕,False,UK,5
+vqklmrjliuh,123357,1626,1566,Travel enthusiast ✈️,False,Japan,9
+fepwnsdfau,29694,4541,323,Digital creator 📸,False,USA,2
+nkvlbrbwpvm,260968,4024,1294,Nature admirer 🌿,True,Germany,3
+aunbhqcb,223695,3887,1528,Dream. Believe. Achieve ✨,True,USA,12
+wgrjzeljkwq,821849,2514,973,Travel enthusiast ✈️,True,UK,3
+mtfbzffxw,38225,3903,1063,Travel enthusiast ✈️,True,Germany,1
+lcimojemgr,213308,1157,177,Travel enthusiast ✈️,True,USA,1
+bjsteebv,117141,3177,802,Music is life 🎶,False,Germany,4
+ecrxhf,733670,2766,872,Dream. Believe. Achieve ✨,True,India,6
+flzocbzjo,283062,507,701,Nature admirer 🌿,True,USA,5
+labdppill,744221,2824,1955,Nature admirer 🌿,False,Germany,1
+fredolyez,176878,4417,357,Nature admirer 🌿,True,USA,5
+aywgauupr,571010,3097,118,Dream. Believe. Achieve ✨,True,USA,3
+lqebdau,889956,4047,1041,Coffee addicted ☕,True,Japan,10
+jtxplemdgj,333930,4195,344,Nature admirer 🌿,True,India,2
+ehgbivx,116796,1626,505,Food lover 🍕,False,Japan,6
+wmnifnrywy,283014,3518,1531,Digital creator 📸,False,Australia,1
+zsafiqvf,522212,2589,1606,Coffee addicted ☕,False,Canada,12
+xzxydkehup,725724,1180,1275,Digital creator 📸,False,Germany,6
+sjdhltwvl,837287,1633,693,Digital creator 📸,True,UK,6
+xzvvkwvaxsmo,922374,1349,764,Digital creator 📸,False,USA,11
+sabeieybpdgt,668155,4884,607,Music is life 🎶,False,Australia,7
+yggjcvo,413966,364,1697,Food lover 🍕,True,Germany,7
+obuobpnkzyt,17066,3682,377,Dog parent 🐶,False,UK,11
+ugcsqpltzxd,209436,2991,959,Dream. Believe. Achieve ✨,True,Germany,11
+tmowxjiyqozf,549012,383,831,Fitness freak 💪,True,Australia,12
+rvwvsukbmkh,266154,1835,405,Food lover 🍕,True,Australia,1
+donmcxnzbb,988034,2227,1994,Dream. Believe. Achieve ✨,True,USA,9
+gtincbkxoquz,321725,311,1751,Tech geek 💻,True,India,6
+vsbzuovmgqj,204638,1196,1751,Digital creator 📸,True,Germany,11
+cfslooyouqc,150469,2719,178,Dream. Believe. Achieve ✨,False,Australia,2
+cztblvqwqhlt,657972,980,560,Nature admirer 🌿,False,Canada,1
